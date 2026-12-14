@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Criar perfil | UpHare</title><link rel="stylesheet" href="css/style.css"><script src="js/cadastro.js" defer></script></head>
+<body class="app-background">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">U</span><span>UpHare</span></a><a class="text-link" href="index.html">← Voltar ao início</a></header>
+<main class="form-shell">
+  <div class="form-intro"><span class="eyebrow">SEU PONTO DE PARTIDA</span><h1>Vamos criar seu perfil?</h1><p>Conte um pouco sobre você. Essas informações ajudam a organizar sua jornada no UpHare.</p></div>
+  <form id="registration-form" class="panel form-panel">
+    <div class="form-grid">
+      <label>Como podemos chamar você?<input name="name" type="text" placeholder="Seu nome" maxlength="60" required></label>
+      <label>Sua idade<input name="age" type="number" min="14" max="24" placeholder="Ex.: 17" required></label>
+      <label class="full">Cidade e estado<input name="location" type="text" placeholder="Ex.: Curitiba - PR" maxlength="80" required></label>
+      <label class="full">O que você está fazendo atualmente?
+        <select name="status" required><option value="">Selecione uma opção</option><option>Estudando</option><option>Estudando e procurando oportunidade</option><option>Procurando a primeira oportunidade</option><option>Fazendo cursos</option><option>Outra situação</option></select>
+      </label>
+    </div>
+    <label class="consent"><input type="checkbox" required> Confirmo que as informações são minhas e aceito utilizá-las neste protótipo local.</label>
+    <p class="privacy-note">Demonstração: os dados ficam salvos somente neste navegador. Não informe documentos, endereço completo ou dados sensíveis.</p>
+    <button class="button button-full" type="submit">Salvar e continuar →</button>
+  </form>
+</main></body></html>
